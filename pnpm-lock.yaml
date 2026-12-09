@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@ai-sdk/openai':
-        specifier: ^4.0.131
-        version: 4.0.131(zod@4.6.7)
+        specifier: ^4.0.132
+        version: 4.0.132(zod@4.6.7)
       ai:
         specifier: ^7.1.3
         version: 7.1.3(zod@4.6.7)
@@ -240,14 +240,8 @@ packages:
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
-  '@ai-sdk/openai@4.0.131':
-    resolution: {integrity: sha512-7wFEXIQvCJHB1W0M6YbfxeLE3ZvRZVy7PSQzJeh9tGLYs75PnQiHBwHxOjNArPfKdc7vzmJSGzmedEy5OqEApQ==}
-    engines: {node: '>=22'}
-    peerDependencies:
-      zod: ^3.25.76 || ^4.1.8
-
-  '@ai-sdk/provider-utils@5.0.89':
-    resolution: {integrity: sha512-yFnWd+eHQzdVjytY1GoPTqzQ/ZWbCTioG9ksAJQdvW5PWffUnN8xcjKWqpD+idzgwmXfOiqhFsFwA3zP6jOTXA==}
+  '@ai-sdk/openai@4.0.132':
+    resolution: {integrity: sha512-x+PSwayb904iNqJnBZOo7FPGkBRLP8JJEbl6f2Knah4z6rhNr74syxn9ORoZ/qfRK+Pt84qIZYKvg8hmn4m2sQ==}
     engines: {node: '>=22'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -2294,18 +2288,10 @@ snapshots:
       '@vercel/oidc': 3.2.0
       zod: 4.6.7
 
-  '@ai-sdk/openai@4.0.131(zod@4.6.7)':
+  '@ai-sdk/openai@4.0.132(zod@4.6.7)':
     dependencies:
       '@ai-sdk/provider': 4.0.40
-      '@ai-sdk/provider-utils': 5.0.89(zod@4.6.7)
-      zod: 4.6.7
-
-  '@ai-sdk/provider-utils@5.0.89(zod@4.6.7)':
-    dependencies:
-      '@ai-sdk/provider': 4.0.40
-      '@standard-schema/spec': 1.1.0
-      '@workflow/serde': 4.1.0
-      eventsource-parser: 3.1.1
+      '@ai-sdk/provider-utils': 5.0.90(zod@4.6.7)
       zod: 4.6.7
 
   '@ai-sdk/provider-utils@5.0.90(zod@4.6.7)':
