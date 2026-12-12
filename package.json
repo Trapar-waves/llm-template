@@ -41,7 +41,7 @@
   },
   "dependencies": {
     "@ai-sdk/openai": "^4.0.133",
-    "ai": "^7.1.4",
+    "ai": "^7.1.5",
     "mdbox": "^0.1.1",
     "pathe": "^2.0.3",
     "vitest": "^5.1.2",
