@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # @trapar-waves/llm-template
 
 ![npm version](https://img.shields.io/npm/v/@trapar-waves/llm-template)
@@ -11,9 +15,9 @@
 
 [English](../README.md) | [中文](./README-CN.md) | [日本語](./README-JP.md)
 
-> Готовый к продакшну шаблон для разработки LLM (больших языковых моделей) приложений, интегрирующий AI-инструменты, типобезопасность TypeScript, валидацию Zod и современные утилиты для разработки.
+> Стартер LLM-приложения с Vercel AI SDK, валидацией Zod и Vitest — типизированный, протестированный, готовый к продакшену.
 
-![llm-template hero](../assets/readme/hero.svg)
+![LLM Template](../assets/readme/hero.svg)
 
 ![Features](../assets/readme/headers/features.svg)
 
@@ -82,6 +86,29 @@
 └── package.json        # Зависимости и скрипты проекта
 ```
 
+## 🧹 Чек-лист
+
+- [ ] Измените `name` и `description` в `package.json`
+- [ ] Замените заголовок страницы и favicon
+- [ ] Укажите своего правообладателя в `LICENSE`
+- [ ] Удалите `release.yml` (он публикует пакет в npm) и ненужный `pages.yml`
+- [ ] Задайте `BASE_PATH`, если сайт разворачивается по подпути
+- [ ] Удалите демонстрационные данные
+
+## 🧭 Какой шаблон выбрать
+
+| Шаблон | Когда выбирать |
+|---|---|
+| React Tailwind | нужен минимальный каркас React + Tailwind |
+| React Mantine Tailwind | нужны готовые компоненты Mantine вместе с утилитами Tailwind |
+| React TanStack | нужны типобезопасный роутинг и кэш серверного состояния |
+| React Ant Design Pro | нужен корпоративный каркас админки или дашборда |
+| React Three MapLibre | нужны 3D-карты на MapLibre |
+| React VisGL MapLibre | нужна масштабная геовизуализация на Deck.gl |
+| Vue Tailwind | нужен минимальный каркас Vue 3 |
+| CLI Template | нужен CLI на Node с бандлингом и цветными логами |
+| LLM Template | нужно типизированное AI-приложение с тестами |
+
 ![Contributing](../assets/readme/headers/contributing.svg)
 
 Участие приветствуется и высоко ценится! Пожалуйста, следуйте этим шагам:
@@ -99,9 +126,15 @@ MIT License © 2025 Trapar Waves
 ## 👤 Автор
 
 - **Rikka:** [admin@rikka.cc](mailto:admin@rikka.cc)
-- **Профиль GitHub:** [Muromi-Rikka](https://github.com/Muromi-Rikka)
+- **Профиль GitHub：** [Muromi-Rikka](https://github.com/Muromi-Rikka)
 
 ## 🔗 Ссылки
 
-- **Репозиторий:** [https://github.com/Trapar-waves/llm-template](https://github.com/Trapar-waves/llm-template)
-- **Issues:** [https://github.com/Trapar-waves/llm-template/issues](https://github.com/Trapar-waves/llm-template/issues)
+- **Репозиторий：** https://github.com/Trapar-waves/llm-template
+- **Проблемы：** https://github.com/Trapar-waves/llm-template/issues
+- **Сайт：** https://trapar-waves.github.io/website/
+- **Документация：** https://trapar-waves.github.io/website/docs/
+
+---
+
+Название вдохновлено волнами трапар из «Эврики 7» — мы просто делаем шаблоны, которые на них катаются.

@@ -3,14 +3,14 @@
   "type": "module",
   "version": "2.0.2",
   "packageManager": "pnpm@12.28.0",
-  "description": "A template for LLM development integrating AI tools, TypeScript, Zod validation, and development utilities like Vitest and Rslib.",
+  "description": "LLM app starter with the Vercel AI SDK, Zod validation, and Vitest — typed, tested, and ready for production.",
   "author": {
-    "email": "admin@rikka.cc",
     "name": "Rikka",
+    "email": "admin@rikka.cc",
     "url": "https://github.com/Muromi-Rikka"
   },
   "license": "MIT",
-  "homepage": "https://github.com/Trapar-waves/llm-template",
+  "homepage": "https://trapar-waves.github.io/website/templates/llm-template/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Trapar-waves/llm-template.git"

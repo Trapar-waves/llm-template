@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/readme/logo.svg" width="56" height="56" alt="Trapar Waves">
+</p>
+
 # @trapar-waves/llm-template
 
 ![npm version](https://img.shields.io/npm/v/@trapar-waves/llm-template)
@@ -11,9 +15,9 @@
 
 [English](../README.md) | [中文](./README-CN.md) | [Русский язык](./README-RU.md)
 
-> 本番環境対応の LLM（大規模言語モデル）アプリケーション開発テンプレート。AI ツール、TypeScript の型安全性、Zod バリデーション、モダンな開発ユーティリティを統合。
+> Vercel AI SDK、Zod 検証、Vitest を統合した LLM アプリのスターター——型安全でテスト済み、すぐ本番へ。
 
-![llm-template hero](../assets/readme/hero.svg)
+![LLM Template](../assets/readme/hero.svg)
 
 ![Features](../assets/readme/headers/features.svg)
 
@@ -82,6 +86,29 @@
 └── package.json        # プロジェクトの依存関係とスクリプト
 ```
 
+## 🧹 チェックリスト
+
+- [ ] `package.json` の `name` と `description` を変更する
+- [ ] ページタイトルと favicon を差し替える
+- [ ] `LICENSE` の著作権者を変更する
+- [ ] `release.yml`（npm へ公開されます）と不要な `pages.yml` を削除する
+- [ ] サブパス配下にデプロイする場合は `BASE_PATH` を設定する
+- [ ] サンプルデータを削除する
+
+## 🧭 どれを選ぶか
+
+| テンプレート | こんなときに |
+|---|---|
+| React Tailwind | 最小構成の React + Tailwind ベースが欲しい |
+| React Mantine Tailwind | 既製の Mantine コンポーネントと Tailwind ユーティリティを併用したい |
+| React TanStack | 型安全なルーティングとサーバー状態キャッシュが欲しい |
+| React Ant Design Pro | エンタープライズ向け管理画面の骨組みが欲しい |
+| React Three MapLibre | MapLibre 上で 3D マップを描きたい |
+| React VisGL MapLibre | Deck.gl で大規模な地理空間可視化をしたい |
+| Vue Tailwind | 最小構成の Vue 3 ベースが欲しい |
+| CLI Template | バンドルと色付きログを備えた Node CLI が欲しい |
+| LLM Template | テスト付きの型安全な AI アプリが欲しい |
+
 ![Contributing](../assets/readme/headers/contributing.svg)
 
 コントリビュートを歓迎します！以下の手順に従ってください：
@@ -98,10 +125,16 @@ MIT License © 2025 Trapar Waves
 
 ## 👤 作者
 
-- **Rikka：** [admin@rikka.cc](mailto:admin@rikka.cc)
+- **Rikka:** [admin@rikka.cc](mailto:admin@rikka.cc)
 - **GitHub プロフィール：** [Muromi-Rikka](https://github.com/Muromi-Rikka)
 
 ## 🔗 リンク
 
-- **リポジトリ：** [https://github.com/Trapar-waves/llm-template](https://github.com/Trapar-waves/llm-template)
-- **Issues：** [https://github.com/Trapar-waves/llm-template/issues](https://github.com/Trapar-waves/llm-template/issues)
+- **リポジトリ：** https://github.com/Trapar-waves/llm-template
+- **イシュー：** https://github.com/Trapar-waves/llm-template/issues
+- **ウェブサイト：** https://trapar-waves.github.io/website/
+- **ドキュメント：** https://trapar-waves.github.io/website/docs/
+
+---
+
+名前は『エウレカセブン』のトラパー・ウェイヴに由来しています。
