@@ -3,7 +3,18 @@ minimumReleaseAge: 0
 minimumReleaseAgeExcludePrune: true
 trustPolicy: no-downgrade
 trustPolicyExcludePrune: true
+trustPolicyExclude:
+  # ai 7.1.20 → @ai-sdk/gateway 4.0.180 → @vercel/oidc@6.0.4 → @vercel/cli-*；
+  # 这些版本为 Vercel 官方发布（含 registry 签名）但缺少 provenance attestation，
+  # 被 no-downgrade 检查判为相对旧版本（oidc 3.2.0）的可信度降级。
+  - "@vercel/oidc"
+  - "@vercel/cli-config"
+  - "@vercel/cli-exec"
 shellEmulator: true
+
+overrides:
+  tinypool: 2.1.2
+  katex: 0.18.2
 
 onlyBuiltDependencies:
   - core-js
