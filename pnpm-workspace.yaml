@@ -14,7 +14,7 @@ shellEmulator: true
 
 overrides:
   tinypool: 2.2.0
-  katex: 0.19.5
+  katex: 0.19.6
 
 onlyBuiltDependencies:
   - core-js
