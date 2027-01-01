@@ -183,7 +183,7 @@ settings:
 
 overrides:
   tinypool: 2.2.0
-  katex: 0.19.6
+  katex: 0.19.8
 
 importers:
 
@@ -1624,8 +1624,8 @@ packages:
     resolution: {integrity: sha512-Z726fSTq3bePK984qIYVhJhUaWkBtjBSm7mdvoz5aHjaU4sH8ap5aLYZor4iw9kSwMx2QObceKddWnoWIPANsg==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  katex@0.19.6:
-    resolution: {integrity: sha512-qGzJuAhb7s45cptNaUWwvDN2gPbsYpCcC5TfJDQGtPPCu4JJAAu15ajiBQUGbSODpgu1ZjDDPJoUEVtAONPdCw==}
+  katex@0.19.8:
+    resolution: {integrity: sha512-LxT5l41WxAVoEok9I95H12lVeGjuij85b074nPZBCSM4oHrRjPI/XELAq6PcjaAIIYPcl1skt9IvHSHxsUuh8A==}
     hasBin: true
 
   keyv@5.6.0:
@@ -3626,7 +3626,7 @@ snapshots:
       eslint-visitor-keys: 5.0.1
       verkit: 0.5.0
 
-  katex@0.19.6:
+  katex@0.19.8:
     dependencies:
       commander: 15.1.0
 
@@ -3942,7 +3942,7 @@ snapshots:
     dependencies:
       '@types/katex': 0.16.8
       devlop: 1.1.0
-      katex: 0.19.6
+      katex: 0.19.8
       micromark-factory-space: 2.1.0
       micromark-util-character: 2.1.1
       micromark-util-symbol: 2.0.1
